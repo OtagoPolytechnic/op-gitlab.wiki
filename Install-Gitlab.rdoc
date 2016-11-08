@@ -1,0 +1,24 @@
+== Install Gitlab on Ubuntu 14.04
+
+=== Download the Gitlab Community Edition Package
+
+ curl -s https://packages.gitlab.com/install/repositories/gitlab/gitlab-ce/script.deb.sh | sudo bash
+ sudo apt-get install gitlab-ce=8.13.3-ce.0
+
+On centos 6 and 7, the following command will open the HTTP and SSH access in the system firewall.
+
+ sudo apt-get install curl openssh-server ca-certificates postfix
+
+Using the following command to re-configure and start-up the Gitlab.
+
+ sudo gitlab-ctl reconfigure
+ sudo gitlab-ctl restart
+
+Open the web-browser and go to the Gitlab. On your first visit, you will be redirected to a password reset screen to provide the password for the initial administrator account. Enter your desired password and you will be redirected back to the login screen. The default account username is *root*. Provide the password you have created earlier and login, after you have login to the Gitlab using the root account you can change the username to anything you want.
+
+
+
+
+
+
+
