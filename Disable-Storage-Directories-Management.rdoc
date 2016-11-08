@@ -1,0 +1,22 @@
+== Documentation about the Disable Storage Directories Management
+
+The omnibus of the Gitlab package will take care of the creating all the necessary directories with the correct ownership and permissions, as well as keeping this update. Some of these directories will hold a large amount of the data so in certain setup, these directories will most likely to be mounted on a NFS or some other share drive. Some types of mount won’t allow automatic creation of directories by root user (default user for initial setup), e.g. NFS with root_squash enabled on the share. To work around this the omnibus of the Gitlab package will attempt to create these directories using the directory’s owner user.
+
+If you have the /etc/gitlab directory mounted, you can turn off the management of that directory.
+
+In the /etc/gitlab/gitlab.rb set the following:
+
+  manage_storage_directories['manage_etc'] = false
+
+If you are mounting all Gitlab storage directories, each one separate mount, you should completely disable the management of storage directories.
+
+In order to disable management of these directories, in the /etc/gitlab/gitlab.rb set the following:
+
+  manage_storage_directories['enable'] = false
+
+*Warning* The omnibus of the Gitlab package still expects these directories to exist on the file system. It is up to the administrator to create and set the correct permissions if this setting has been set.
+
+More Information about the setting of the Gitlab, click here[https://docs.gitlab.com/omnibus/settings/configuration.html#disable-storage-directories-management]
+
+
+
