@@ -1,0 +1,48 @@
+== Example of the files in the Gitlab community edition package
+
+* /opt/gitlab/version-manifest.txt
+* /opt/gitlab/version-manifest.json
+* /opt/gitlab/LICENSES/runit-COPYING
+* /opt/gitlab/LICENSES/rubygems-LICENSE.txt
+* /opt/gitlab/LICENSES/registry-LICENSE
+* /opt/gitlab/LICENSES/rb-readline-LICENSE
+* /opt/gitlab/LICENSES/python-docutils-COPYING.txt
+* /opt/gitlab/LICENSES/package-scripts-LICENSE
+* /opt/gitlab/LICENSES/omnibus-ctl-LICENSE
+* /opt/gitlab/LICENSES/ohai-LICENSE
+* /opt/gitlab/LICENSES/nodejs-LICENSE
+* /opt/gitlab/LICENSES/nginx-LICENSE
+* /opt/gitlab/LICENSES/ncurses-ncurses.faq.html
+* /opt/gitlab/LICENSES/ncurses-ncurses-license.html
+* /opt/gitlab/LICENSES/mixlib-log-LICENSE
+* /opt/gitlab/LICENSES/mattermost-GITLAB-MATTERMOST-COMPILED-LICENSE.txt
+* /opt/gitlab/LICENSES/logrotate-COPYING
+* /opt/gitlab/LICENSES/jemalloc-COPYING
+* /opt/gitlab/LICENSES/gitlab-workhorse-LICENSE
+* /opt/gitlab/LICENSES/gitlab-shell-LICENSE
+* /opt/gitlab/LICENSES/gitlab-selinux-LICENSE
+* /opt/gitlab/LICENSES/gitlab-scripts-LICENSE
+* /opt/gitlab/LICENSES/gitlab-rails-LICENSE
+* /opt/gitlab/LICENSES/gitlab-rails-gitlab-gem-licenses
+* /opt/gitlab/LICENSES/gitlab-psql-LICENSE
+* /opt/gitlab/LICENSES/gitlab-ctl-LICENSE
+* /opt/gitlab/LICENSES/gitlab-cookbooks-LICENSE
+* /opt/gitlab/LICENSES/gitlab-config-template-LICENSE
+* /opt/gitlab/LICENSES/git-COPYING
+* /opt/gitlab/LICENSES/config_guess-config.sub
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

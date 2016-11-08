@@ -1,1 +1,0 @@
-###Example of the files in the Gitlab community edition package
