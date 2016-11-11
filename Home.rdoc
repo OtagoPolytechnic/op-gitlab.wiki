@@ -1,4 +1,5 @@
 == Welcome to the OP-Gitlab wiki!
 
-For the Gitlab, we using the Gitlab Community Edition package install on the Ubuntu 14.04 and set it up by following the guide line from the Gitlab website. There will be how to download the Gitlab Community Edition package and there will be a step on how to setup the Gitlab. There also will be a documentation about the storage directories management for setting up the repositories storage on another volume of storage. There also an example of the configuration file of the Gitlab on the Github here[https://github.com/OtagoPolytechnic/op-gitlab].
+In this OP-Gitlab wiki will show you how to download and install Gitlab Community Edition Package on the Ubuntu 14.04. There will be a step by step on how to set up the Gitlab. There also will be a documentation about the storage directories management of the Gitlab. This document will help you to set up the Gitlab repositories storage on another volume of the storage. There is an example of the configuration file of the Gitlab on the Github here[https://github.com/OtagoPolytechnic/op-gitlab].
+
 
